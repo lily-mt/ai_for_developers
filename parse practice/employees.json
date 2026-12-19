@@ -1,0 +1,6 @@
+[
+    {"name": "John", "gender": "male", "age": 25},
+    {"name": "Anna", "gender": "female", "age": 23},
+    {"name": "David", "gender": "male", "age": 30},
+    {"name": "Maria", "gender": "female", "age": 27}
+]
