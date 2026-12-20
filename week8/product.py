@@ -14,7 +14,7 @@ cart=[]
 
 
 
-def find_product(product_id:str)->str:
+def find_product(product_id:str):
     """search for  product in store and return information about it"""
     for product in PRODUCTS:
         if product_id.strip().upper() == product['id']:
