@@ -35,6 +35,9 @@ def get_score(item):
 
 
 def semantic_search(query, limit=3):
+    for p in PRODUCTS:
+        if str(p["id"]).lower() == query.strip().lower():
+            return [{"product": p, "score": 1.0}]
     
     index = load_index()
     user_vector = get_embeddings([query])[0]
